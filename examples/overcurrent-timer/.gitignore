@@ -1,0 +1,5 @@
+/build/
+/test_overcurrent_timer
+/test_overcurrent_timer.exe
+/*.obj
+/*.pdb

@@ -1,0 +1,17 @@
+/build/
+/out/
+/examples/overcurrent-timer/build*/
+/examples/overcurrent-timer/out/
+*.o
+*.obj
+*.exe
+*.pdb
+*.ilk
+__pycache__/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.*
+/private/
